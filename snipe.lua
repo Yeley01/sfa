@@ -203,6 +203,3 @@ end)
 
 say("AUTO ON na — hulat sa spawn")
 genv.SFA_KILL = function() running = false; pcall(function() gui:Destroy() end) end
-
-
-ara
